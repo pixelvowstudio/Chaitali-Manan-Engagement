@@ -102,17 +102,6 @@ footer{text-align:center;padding:35px 20px;color:#8b705d;border-top:1px solid #d
 .calendar-btn:hover{background:#8f632c;transform:translateY(-2px);}
 @media(max-width:600px){.calendar-btn{width:calc(100% - 30px);max-width:300px;padding:13px 16px;}}
 </style>
-<meta property="og:type" content="website"/>
-<meta property="og:title" content="ચૈતાલી ♥ મનન | Engagement Invitation"/>
-<meta property="og:description" content="ચૈતાલી અને મનનના સગાઈ સમારોહમાં આપનું હાર્દિક સ્વાગત છે."/>
-<meta property="og:url" content="https://meek-speculoos-18c6bd.netlify.app/"/>
-<meta property="og:image" content="https://meek-speculoos-18c6bd.netlify.app/cover.webp"/>
-<meta property="og:image:width" content="1024"/>
-<meta property="og:image:height" content="1536"/>
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="ચૈતાલી ♥ મનન | Engagement Invitation"/>
-<meta name="twitter:description" content="ચૈતાલી અને મનનના સગાઈ સમારોહમાં આપનું હાર્દિક સ્વાગત છે."/>
-<meta name="twitter:image" content="https://meek-speculoos-18c6bd.netlify.app/cover.webp"/>
 </head>
 <body>
 <header class="topbar"><nav class="nav"><div class="brand">ચૈતાલી <span class="brand-heart">♥</span> મનન</div><div class="navlinks"><a href="#welcome"><span class="nav-icon">⌂</span> HOME</a><a href="#blessings"><span class="nav-icon">❀</span> INVITATION</a><a href="#event"><span class="nav-icon">✦</span> EVENT</a><a href="#family-portraits"><span class="nav-icon">♧</span> FAMILY</a><a href="#venue"><span class="nav-icon">⌖</span> VENUE</a></div></nav></header>
@@ -266,6 +255,109 @@ footer{text-align:center;padding:35px 20px;color:#8b705d;border-top:1px solid #d
 <p class="quote">આવો, પ્રેમના આ સુંદર પ્રસંગને આપના આશીર્વાદથી યાદગાર બનાવીએ.</p>
 <div class="actions"><a class="btn outline" href="#welcome">BACK TO TOP ↑</a></div>
 </div></section>
+
+<style id="rsvp-section-style">
+#rsvp-section{background:linear-gradient(145deg,#fffaf1,#f4e4d5);border-top:1px solid #d6b985}
+.rsvp-card{max-width:720px;margin:0 auto;padding:clamp(22px,5vw,38px);background:linear-gradient(145deg,#fffdf8,#f5e7da);border:1px solid #c59b5b;border-radius:22px;box-shadow:0 12px 30px #6d452015;text-align:center}
+.rsvp-card .rsvp-copy{color:#765747;line-height:1.85;margin:0 auto 20px;max-width:600px}
+.rsvp-form{text-align:left;max-width:520px;margin:0 auto}
+.rsvp-form label{display:block;color:#80552f;font-size:16px;margin:14px 0 7px}
+.rsvp-form select,.rsvp-form input{width:100%;min-height:48px;padding:11px 13px;border:1px solid #c9a46d;border-radius:11px;background:#fffdf8;color:#563b32;font:16px Georgia,"Noto Serif Gujarati",serif;outline-color:#b8873f}
+.rsvp-names{display:grid;grid-template-columns:1fr;gap:5px;margin-top:8px}
+.rsvp-submit{display:block;width:100%;margin:22px auto 0;min-height:50px;border:0;border-radius:999px;background:#a87935;color:white;font:700 15px Georgia,"Noto Serif Gujarati",serif;cursor:pointer;box-shadow:0 5px 14px #78501e22}
+.rsvp-submit:disabled{opacity:.65;cursor:wait}
+.rsvp-note{font-size:13px;line-height:1.8;color:#806b59;margin:17px auto 0;max-width:540px}
+#rsvpStatus{min-height:24px;margin:14px 0 0;text-align:center;color:#76552f;font-size:14px;line-height:1.7}
+@media(max-width:600px){.rsvp-card{padding:22px 16px}.rsvp-form label{font-size:15px}}
+</style>
+<section id="rsvp-section">
+  <div class="wrap">
+    <div class="section-title">
+      <div class="eyebrow">Guest Confirmation</div>
+      <h2>💐 આપનું આગમન અમારે માટે અમૂલ્ય છે 💐</h2>
+    </div>
+    <div class="rsvp-card">
+      <p class="rsvp-copy">ચૈતાલી અને મનનના સગાઈ સમારોહમાં આપ સહપરિવાર પધારી અમારી ખુશીમાં સહભાગી બનો, એ અમારે માટે આનંદની વાત છે.<br>કૃપા કરીને પધારનાર સભ્યોની સંખ્યા અને નામ જણાવશો, જેથી યોગ્ય વ્યવસ્થા કરી શકાય.<br><strong>નોંધ: દરેક પરિવાર તરફથી માત્ર એક જ સભ્યે ફોર્મ ભરવાનું રહેશે.</strong></p>
+      <form class="rsvp-form" id="rsvpForm">
+        <label for="rsvpCount">પરિવારમાંથી કેટલા સભ્યો પધારવાના છે?</label>
+        <select id="rsvpCount" name="count" required>
+          <option value="">સભ્યોની સંખ્યા પસંદ કરો</option>
+          <option value="1">1 સભ્ય</option><option value="2">2 સભ્યો</option><option value="3">3 સભ્યો</option>
+          <option value="4">4 સભ્યો</option><option value="5">5 સભ્યો</option><option value="6">6 સભ્યો</option>
+        </select>
+        <div class="rsvp-names" id="rsvpNames"></div>
+        <button class="rsvp-submit" id="rsvpSubmit" type="submit">વિગતો મોકલો</button>
+        <p class="rsvp-note">આપની માહિતી માત્ર સમારોહના આયોજન અને વ્યવસ્થા માટે ઉપયોગમાં લેવામાં આવશે. આપનો ખૂબ ખૂબ આભાર! ❤️</p>
+        <p id="rsvpStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<script id="rsvp-section-script">
+(function(){
+  const endpoint = 'https://script.google.com/macros/s/AKfycbyKEzNTEQld5WQfpjW33NOIKklJA6T3hA6DEeDxqgQOEfs9dA4S2KMTVT8WnAZY-oqX/exec';
+  const form = document.getElementById('rsvpForm');
+  const countSelect = document.getElementById('rsvpCount');
+  const namesWrap = document.getElementById('rsvpNames');
+  const submit = document.getElementById('rsvpSubmit');
+  const status = document.getElementById('rsvpStatus');
+  if (!form || !countSelect || !namesWrap) return;
+
+  function renderNameFields(){
+    const count = Number(countSelect.value || 0);
+    namesWrap.replaceChildren();
+    for(let i=1;i<=count;i++){
+      const label=document.createElement('label');
+      label.htmlFor='rsvpName'+i;
+      label.textContent='સભ્ય '+i+' નું નામ';
+      const input=document.createElement('input');
+      input.id='rsvpName'+i;
+      input.name='name'+i;
+      input.type='text';
+      input.autocomplete='name';
+      input.maxLength=80;
+      input.required=true;
+      input.placeholder='નામ લખો';
+      namesWrap.append(label,input);
+    }
+  }
+  countSelect.addEventListener('change',renderNameFields);
+  form.addEventListener('submit',async function(event){
+    event.preventDefault();
+    if(!form.reportValidity()) return;
+    const count=Number(countSelect.value);
+    const names=[];
+    for(let i=1;i<=count;i++){
+      const field=document.getElementById('rsvpName'+i);
+      const name=(field?.value || '').trim();
+      if(!name){field?.focus();return;}
+      names.push(name);
+    }
+    submit.disabled=true;
+    submit.textContent='મોકલાઈ રહ્યું છે...';
+    status.textContent='કૃપા કરીને થોડી ક્ષણ રાહ જુઓ...';
+    try{
+      // text/plain is a simple cross-origin POST and avoids a browser preflight.
+      // Apps Script receives the JSON body in e.postData.contents.
+      await fetch(endpoint,{
+        method:'POST',
+        mode:'no-cors',
+        headers:{'Content-Type':'text/plain;charset=UTF-8'},
+        body:JSON.stringify({names:names})
+      });
+      status.textContent='આભાર! આપની વિગતો મોકલવાની વિનંતી થઈ ગઈ છે. ❤️';
+      form.reset();
+      namesWrap.replaceChildren();
+    }catch(error){
+      status.textContent='માફ કરશો, વિગતો મોકલી શકાઈ નથી. કૃપા કરીને ફરી પ્રયાસ કરો.';
+    }finally{
+      submit.disabled=false;
+      submit.textContent='વિગતો મોકલો';
+    }
+  });
+})();
+</script>
+
 <footer><div class="orn">✦ ❧ ✦</div><div>ચૈતાલી ♥ મનન · સગાઈ સમારોહ</div><div>With love from the Bornare family</div></footer>
 <script>
 const target=new Date("2027-01-31T11:00:00+05:30").getTime();
